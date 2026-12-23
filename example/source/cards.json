@@ -1,0 +1,13 @@
+{"title": "Atlas 1.4: what changed",
+ "intro": "Atlas is a made-up trip planner, so nothing here is real. Press a picture to enlarge it, choose on each card, then press Copy my answer.",
+ "cards": [
+  {"change": "The next trip stands out", "text": "The trip that comes first is larger and says how many days are left.",
+   "why": "It is what people open the app for.", "before": "1-before.png", "after": "1-after.png"},
+  {"change": "Dates and people in light grey", "text": "The names of the trips stand out more, because everything beside them is paler.",
+   "say": "Take out", "why": "On a phone in daylight the dates can no longer be read.", "before": "2-before.png", "after": "2-after.png", "crop": false},
+  {"change": "The empty list says what to do", "text": "Someone with no trips yet is told how to add the first one.",
+   "why": "The old text left new people stuck.", "before": "No trips.", "after": "No trips yet. Press New trip and pick a place; you can add dates later."},
+  {"question": "Show the year beside the date?", "text": "The list shows only the day and the month.",
+   "say": "Yes", "why": "Trips planned more than a year ahead look like this year's."},
+  {"question": "Where do past trips go?", "text": "They stay in the list now, above the ones to come.",
+   "choices": ["Own tab", "Bottom of the list"], "say": "Own tab", "why": "People look at them for memories, not for planning."}]}

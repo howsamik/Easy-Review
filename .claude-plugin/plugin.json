@@ -1,0 +1,19 @@
+{
+  "name": "easy-review",
+  "version": "1.0.0",
+  "description": "See what Claude changed in your app: before and after side by side, with Keep, Take out or Other on every change, and one button to copy your answer back.",
+  "author": {
+    "name": "@whysamik",
+    "url": "https://github.com/howsamik"
+  },
+  "homepage": "https://github.com/howsamik/Easy-Review",
+  "repository": "https://github.com/howsamik/Easy-Review",
+  "license": "MIT",
+  "keywords": [
+    "review",
+    "before-after",
+    "ui",
+    "feedback",
+    "screenshots"
+  ]
+}
