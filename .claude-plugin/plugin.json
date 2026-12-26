@@ -8,7 +8,7 @@
   },
   "homepage": "https://github.com/howsamik/Easy-Review",
   "repository": "https://github.com/howsamik/Easy-Review",
-  "license": "MIT",
+  "license": "GPL-3.0-only",
   "keywords": [
     "review",
     "before-after",

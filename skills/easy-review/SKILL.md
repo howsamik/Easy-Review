@@ -1,7 +1,7 @@
 ---
 name: easy-review
 description: "Use when Claude has changed or built something in code and the user should judge it, or has several questions for them: one HTML page with a card for each, before and after side by side, Keep / Take out / Other, and an answer to copy. Also when they say easy-review, review page, or before and after."
-license: MIT
+license: GPL-3.0-only, see LICENSE.txt and NOTICE.txt
 metadata:
   author: "@whysamik"
 ---

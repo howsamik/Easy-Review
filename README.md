@@ -54,4 +54,4 @@ example/              a page to try, and the files it was built from
 
 ## Credit and licence
 
-Made by @whysamik (Instagram) · @whysamik_ (Discord). Released under the MIT licence: use it, change it, share it, and keep the credit line. See `LICENSE`. An independent project, not affiliated with Anthropic. *Claude* is the name of Anthropic's product, used here only to say what this works with.
+Made by @whysamik (Instagram) · @whysamik_ (Discord). Free and open source under the GNU General Public License, version 3 (GPL-3.0): use it, change it and pass it on. A copy you pass on, changed or not, keeps the credit, stays under this licence and comes with its readable files. The pages you make with it are yours. The full text is in `LICENSE`, and the added terms on credit and on what is yours are in [`skills/easy-review/NOTICE.txt`](skills/easy-review/NOTICE.txt). An independent project, not affiliated with Anthropic. *Claude* is the name of Anthropic's product, used here only to say what this works with.

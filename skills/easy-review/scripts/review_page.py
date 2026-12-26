@@ -1,3 +1,4 @@
+# Easy-Review. Copyright (C) 2026 @whysamik. GPL-3.0-only, with the added terms in NOTICE.txt.
 """python review_page.py cards.json review.html   The cards file is described in SKILL.md.
 
 Builds one self-contained page. File paths are relative to cards.json. Anything wrong is listed and no page is written.

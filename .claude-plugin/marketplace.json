@@ -10,7 +10,7 @@
       "name": "easy-review",
       "source": "./",
       "description": "See what Claude changed in your app: before and after side by side, with Keep, Take out or Other on every change, and one button to copy your answer back.",
-      "license": "MIT"
+      "license": "GPL-3.0-only"
     }
   ]
 }
